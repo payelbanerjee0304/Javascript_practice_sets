@@ -9,7 +9,7 @@ let startword = "I";
 let endword = "son";
 console.log(str.includes(word) ? "Human" : "Animal");
 console.log(str.startsWith(startword) ? "Right word" : "error");
-console.log(str.includes(word) ? "Ends well" : "error");
+console.log(str.endsWith(endword) ? "Ends well" : "error");
 
 //3rd ques
 console.log(a.toLowerCase());
