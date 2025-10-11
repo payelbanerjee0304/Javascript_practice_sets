@@ -1,5 +1,6 @@
 var randomNumber = Math.trunc(Math.random() * 100);
 console.log(randomNumber);
+
 // var randomNumber = 10;
 
 // let storedVariable = randomNumber;
